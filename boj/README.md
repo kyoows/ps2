@@ -27,6 +27,7 @@
 * [17000](./17000/README.md) (1 solved)
 * [18000](./18000/README.md) (1 solved)
 * [18800](./18800/README.md) (1 solved)
+* [19500](./19500/README.md) (0 solved)
 * [20200](./20200/README.md) (1 solved)
 * [21900](./21900/README.md) (1 solved)
 * [25300](./25300/README.md) (2 solved)
